@@ -36,6 +36,7 @@ class Library:
 
 # 🔐 Login Feature (NEW)
 def login():
+    print("Welcome to LMS - LOGIN FEATURE")
     username = input("Enter username: ")
     password = input("Enter password: ")
 
