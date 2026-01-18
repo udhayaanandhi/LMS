@@ -53,6 +53,7 @@ def main():
 
     library = Library()
     while True:
+        print("Welcome to LMS - MAIN BRANCH")
         print("\n--- Library Management System ---")
         print("1. Add Book")
         print("2. Display Books")
